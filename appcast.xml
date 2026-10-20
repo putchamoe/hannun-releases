@@ -10,6 +10,16 @@
       주석 안에 항목 태그 글자를 쓰지 않음 — 1.0.1 항목이 주석 안에 들어가 무시된 사고(2026-10-06)
     -->
         <item>
+            <title>1.0.3</title>
+            <pubDate>Tue, 20 Oct 2026 09:30:22 +0900</pubDate>
+            <link>https://putchamoe.com/hannun/</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/putchamoe/hannun-releases/releases/download/v1.0.3/Hannun-1.0.3.dmg" length="12082570" type="application/octet-stream" sparkle:edSignature="Q6nvBl0eYy6S3VO4HZIRYUA8tGg4lu3ZQGXgcR4iplPQSeSTVteo9RjCRxfgu4q3YL9O5qEONze0cAdGIslQAA=="/>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Thu, 15 Oct 2026 10:31:11 +0900</pubDate>
             <link>https://putchamoe.com/hannun/</link>
