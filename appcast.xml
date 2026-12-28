@@ -10,6 +10,22 @@
       주석 안에 항목 태그 글자를 쓰지 않음 — 1.0.1 항목이 주석 안에 들어가 무시된 사고(2026-10-06)
     -->
         <item>
+            <title>1.1.0</title>
+            <pubDate>Mon, 28 Dec 2026 13:20:03 +0900</pubDate>
+            <link>https://putchamoe.com/hancham/</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink>https://putchamoe.com/hannun-releases/notes/ko/1.1.0.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://putchamoe.com/hannun-releases/notes/ko/1.1.0.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en">https://putchamoe.com/hannun-releases/notes/en/1.1.0.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://putchamoe.com/hannun-releases/notes/ja/1.1.0.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://putchamoe.com/hannun-releases/notes/zh-Hans/1.1.0.html</sparkle:releaseNotesLink>
+            <sparkle:fullReleaseNotesLink>https://putchamoe.com/hannun-releases/notes/ko/index.html</sparkle:fullReleaseNotesLink>
+            <enclosure url="https://github.com/putchamoe/hannun-releases/releases/download/v1.1.0/Hannun-1.1.0.dmg" length="29680255" type="application/octet-stream" sparkle:edSignature="9qc/huBinaVeSqUFSzeyEfa2drxjoQjjCNmfluZA+n1oIWRH2NqK8fY4ZDqGIvOe/p1xlGtzrDKTlqaFGvX0AA=="/>
+        </item>
+        <item>
             <title>1.0.4</title>
             <pubDate>Tue, 27 Oct 2026 10:02:08 +0900</pubDate>
             <link>https://putchamoe.com/hannun/</link>
